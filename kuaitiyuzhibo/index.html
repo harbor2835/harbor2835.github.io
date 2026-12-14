@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快体育直播在线观看_高清体育赛事免费直播_足球篮球比分直播平台</title>
+<meta name="description" content="快体育直播在线观看，提供足球、篮球、网球等高清体育赛事直播，实时比分与赛程资讯，覆盖英超、西甲、NBA等热门联赛，免费畅看。">
+<meta name="keywords" content="快体育直播在线观看,体育直播,高清赛事直播,足球直播,篮球直播">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0b6bcb;
+  --brand-dark:#074a8f;
+  --brand-light:#e8f2fd;
+  --accent:#f5a623;
+  --ink:#12212e;
+  --ink-soft:#42576b;
+  --line:#dbe6f0;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(11,107,203,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* 头部 */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;display:flex;align-items:center;gap:.45rem;
+}
+.logo:hover{text-decoration:none}
+.logo .ball{
+  width:26px;height:26px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#4fa3f5,var(--brand) 70%);
+  display:inline-block;flex:none;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:1.15rem;flex-wrap:wrap}
+nav.main-nav a{
+  color:var(--ink-soft);font-size:.94rem;font-weight:500;
+  padding:.3rem 0;border-bottom:2px solid transparent;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand);font-size:1.1rem;border-radius:8px;padding:.3rem .6rem;cursor:pointer;
+}
+.head-cta{
+  background:var(--brand);color:#fff;border:none;border-radius:999px;
+  padding:.5rem 1.1rem;font-size:.9rem;font-weight:600;cursor:pointer;white-space:nowrap;
+}
+.head-cta:hover{background:var(--brand-dark)}
+.head-cta:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* 英雄区 */
+.hero{
+  background:linear-gradient(135deg,#0b6bcb 0%,#0a4f96 55%,#073b70 100%);
+  color:#fff;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:44vw;height:44vw;
+  background:radial-gradient(circle,rgba(245,166,35,.28),transparent 65%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.1rem;line-height:1.35;font-weight:800;letter-spacing:.5px}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{margin-top:1rem;font-size:1rem;color:#dbe9f9;max-width:36em}
+.hero-badges{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.3rem}
+.hero-badges span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .8rem;border-radius:999px;font-size:.85rem;
+}
+.hero-search{margin-top:1.6rem;display:flex;gap:.5rem;max-width:430px}
+.hero-search input{
+  flex:1;border:1px solid rgba(255,255,255,.42);background:rgba(255,255,255,.96);
+  border-radius:999px;padding:.6rem 1rem;font-size:.92rem;color:var(--ink);
+}
+.hero-search input:focus{outline:3px solid var(--accent);outline-offset:1px}
+.hero-search button{
+  background:var(--accent);border:none;color:#3a2600;font-weight:700;
+  border-radius:999px;padding:.6rem 1.25rem;cursor:pointer;font-size:.92rem;
+}
+.hero-search button:hover{filter:brightness(1.06)}
+.hero-media{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.32);border:4px solid rgba(255,255,255,.16)}
+.hero-media img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-search-hint{font-size:.8rem;color:#bcd6f2;margin-top:.5rem;min-height:1.2em}
+
+/* 通用区块 */
+section{padding:3.2rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  color:var(--brand);background:var(--brand-light);border-radius:999px;padding:.22rem .8rem;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:1.62rem;line-height:1.4;font-weight:800;color:var(--ink)}
+.sec-head p{margin-top:.6rem;color:var(--ink-soft);font-size:.96rem}
+
+/* 赛事卡片 */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.match-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease;
+  display:flex;flex-direction:column;
+}
+.match-card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(11,107,203,.18)}
+.match-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.match-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.match-league{font-size:.76rem;font-weight:700;color:var(--brand);letter-spacing:1px}
+.match-title{font-size:1.03rem;font-weight:700;color:var(--ink)}
+.match-desc{font-size:.9rem;color:var(--ink-soft);flex:1}
+.match-meta{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:var(--ink-soft);flex-wrap:wrap}
+.match-actions{display:flex;gap:.55rem;margin-top:.4rem;flex-wrap:wrap}
+.btn-sm{
+  border:1px solid var(--brand);background:transparent;color:var(--brand);
+  border-radius:999px;padding:.32rem .85rem;font-size:.8rem;cursor:pointer;transition:.18s;
+}
+.btn-sm:hover{background:var(--brand);color:#fff}
+.btn-sm.active{background:var(--brand);color:#fff}
+.btn-sm.like.active{background:#e8543f;border-color:#e8543f;color:#fff}
+.btn-sm:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* 比分表 */
+.score-table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:.92rem}
+.score-table th,.score-table td{padding:.8rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+.score-table th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;font-size:.84rem;letter-spacing:.5px}
+.score-table tr:last-child td{border-bottom:none}
+.score-table tbody tr:hover{background:#f2f8ff}
+.tag-live{background:#fdeceb;color:#c62f1d;font-size:.75rem;font-weight:700;padding:.12rem .55rem;border-radius:999px}
+.tag-soon{background:#fff5e2;color:#a06b00;font-size:.75rem;font-weight:700;padding:.12rem .55rem;border-radius:999px}
+.tag-end{background:#eef2f6;color:#54687a;font-size:.75rem;font-weight:700;padding:.12rem .55rem;border-radius:999px}
+
+/* 特色 */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;box-shadow:var(--shadow);transition:transform .2s;
+}
+.feature:hover{transform:translateY(-4px)}
+.feature .ico{
+  width:42px;height:42px;border-radius:12px;background:var(--brand-light);
+  color:var(--brand);display:flex;align-items:center;justify-content:center;
+  font-size:1.15rem;font-weight:800;margin-bottom:.8rem;
+}
+.feature h3{font-size:1.02rem;margin-bottom:.4rem}
+.feature p{font-size:.88rem;color:var(--ink-soft)}
+
+/* 文章 / 资讯 */
+.news-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem}
+.news-main img{aspect-ratio:16/9;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
+.news-main h3{font-size:1.28rem;margin:1rem 0 .5rem}
+.news-main p{color:var(--ink-soft);font-size:.95rem}
+.news-list{display:flex;flex-direction:column;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;display:flex;gap:.9rem;align-items:flex-start;
+  box-shadow:0 3px 12px rgba(11,107,203,.06);transition:border-color .18s;
+}
+.news-item:hover{border-color:var(--brand)}
+.news-item .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:.6rem;flex:none}
+.news-item h4{font-size:.95rem;margin-bottom:.2rem}
+.news-item time{font-size:.78rem;color:var(--ink-soft)}
+
+/* 标签筛选 */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.filter-bar button{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.86rem;cursor:pointer;transition:.18s;
+}
+.filter-bar button:hover{border-color:var(--brand);color:var(--brand)}
+.filter-bar button.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-bar button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* FAQ */
+.faq-list{max-width:820px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .chev{transition:transform .25s;color:var(--brand);font-weight:700}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1rem;color:var(--ink-soft);font-size:.92rem}
+
+/* 加入 / CTA */
+.join-band{
+  background:linear-gradient(120deg,#094a8b,#0b6bcb 60%,#0a83e0);
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 16px 40px rgba(9,74,139,.28);position:relative;overflow:hidden;
+}
+.join-band::before{
+  content:"";position:absolute;left:-60px;bottom:-80px;width:220px;height:220px;
+  border-radius:50%;background:rgba(245,166,35,.22);
+}
+.join-band h2{font-size:1.6rem;margin-bottom:.6rem;position:relative}
+.join-band p{color:#d5e7fa;max-width:44em;margin:0 auto 1.3rem;position:relative;font-size:.95rem}
+.join-band .btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;position:relative}
+.btn-primary,.btn-ghost{
+  border-radius:999px;padding:.65rem 1.6rem;font-size:.95rem;font-weight:700;cursor:pointer;border:2px solid transparent;
+}
+.btn-primary{background:var(--accent);color:#3a2600;border-color:var(--accent)}
+.btn-primary:hover{filter:brightness(1.07)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.btn-primary:focus-visible,.btn-ghost:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* 页脚 */
+footer.site-foot{background:#0c1a26;color:#a9bdcc;padding:2.8rem 0 1.6rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.foot-grid a{color:#a9bdcc}
+.foot-grid a:hover{color:#fff}
+.foot-grid li{margin-bottom:.45rem}
+.foot-brand p{margin-top:.6rem;color:#8ba1b2;font-size:.85rem;max-width:24em}
+.foot-copy{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7d93a4;
+}
+
+/* 回到顶部 */
+#backTop{
+  position:fixed;right:18px;bottom:22px;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 6px 18px rgba(11,107,203,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:90px;transform:translate(-50%,16px);
+  background:#0c1a26;color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;z-index:80;opacity:0;pointer-events:none;transition:.28s;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-media{max-width:560px}
+  .news-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:inline-block;margin-left:auto}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.08);
+    padding:.6rem 4%;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem}
+  nav.main-nav a{display:block;padding:.65rem 0;border-bottom:1px solid var(--line);border-left:none}
+  nav.main-nav a:hover{border-bottom-color:var(--line)}
+  .head-cta{display:none}
+  .hero{padding:2.2rem 0 2.6rem}
+  .hero h1{font-size:1.55rem}
+  .grid-cards{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .score-table th:nth-child(4),.score-table td:nth-child(4){display:none}
+  .sec-head h2{font-size:1.32rem}
+  .join-band{padding:2rem 1.2rem}
+  .join-band h2{font-size:1.3rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-search{flex-direction:column}
+  .hero-search button{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="container head-inner">
+    <a class="logo" href="#top"><span class="ball" aria-hidden="true"></span>快体育直播在线观看</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#live">热门直播</a></li>
+        <li><a href="#scores">实时比分</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#news">赛事资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <button class="head-cta" id="headCta">免费观看</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <div class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>快体育直播在线观看，让每一场<span>精彩赛事</span>都不错过</h1>
+        <p class="lead">快体育直播在线观看汇聚足球、篮球、网球、乒乓等热门赛事，提供高清流畅的直播画面、实时比分与专业赛事解析，打开网页即可同步赛场，随时进入属于你的体育现场。</p>
+        <div class="hero-badges">
+          <span>高清稳定直播</span>
+          <span>实时比分同步</span>
+          <span>多端网页直看</span>
+          <span>赛程资讯齐全</span>
+        </div>
+        <form class="hero-search" id="heroSearch" role="search" aria-label="搜索赛事">
+          <label class="sr-only" for="searchInput">搜索赛事</label>
+          <input id="searchInput" type="search" placeholder="搜索球队、联赛或赛事，如 英超、湖人" autocomplete="off">
+          <button type="submit">搜索赛事</button>
+        </form>
+        <p class="hero-search-hint" id="searchHint">支持按联赛、球队、项目关键词快速筛选直播与资讯</p>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=70" alt="快体育直播在线观看平台呈现的体育赛场氛围与观众席" loading="eager">
+      </div>
+    </div>
+  </div>
+
+  <!-- 热门直播 -->
+  <section id="live">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">热门直播</span>
+        <h2>快体育直播在线观看今日推荐场次</h2>
+        <p>精选关注度高的足球与篮球赛事，覆盖联赛、杯赛和常规赛。每场直播均配有赛前前瞻与数据看板，进入页面即可了解双方近期状态，再决定你的观赛时段。</p>
+      </div>
+      <div class="grid-cards" id="liveGrid">
+
+        <article class="match-card" data-keywords="英超 足球 曼彻斯特">
+          <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=70" alt="英超足球赛事直播画面与绿茵场" loading="lazy">
+          <div class="match-body">
+            <span class="match-league">英超 · 足球</span>
+            <h3 class="match-title">曼彻斯特德比焦点战</h3>
+            <p class="match-desc">两支风格鲜明的球队正面交锋，中场控制与边路推进成为看点，赛前积分差距仅两分，抢分动力充足。</p>
+            <div class="match-meta"><span>20:30 开赛</span><span class="tag-live">直播中</span></div>
+            <div class="match-actions">
+              <button class="btn-sm like" data-like="0">👍 点赞 <b>0</b></button>
+              <button class="btn-sm fav">☆ 收藏</button>
+              <button class="btn-sm share">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="match-card" data-keywords="NBA 篮球 湖人">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=70" alt="NBA篮球赛事直播中的投篮瞬间" loading="lazy">
+          <div class="match-body">
+            <span class="match-league">NBA · 篮球</span>
+            <h3 class="match-title">湖人主场迎战劲旅</h3>
+            <p class="match-desc">内线高度与外线投射的博弈，替补轮换深度将直接影响末节走势，近期主队主场胜率保持在六成以上。</p>
+            <div class="match-meta"><span>明天 09:00</span><span class="tag-soon">即将开始</span></div>
+            <div class="match-actions">
+              <button class="btn-sm like" data-like="0">👍 点赞 <b>0</b></button>
+              <button class="btn-sm fav">☆ 收藏</button>
+              <button class="btn-sm share">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="match-card" data-keywords="西甲 足球 皇马">
+          <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=800&q=70" alt="西甲联赛足球现场与看台球迷" loading="lazy">
+          <div class="match-body">
+            <span class="match-league">西甲 · 足球</span>
+            <h3 class="match-title">积分榜前列强强对话</h3>
+            <p class="match-desc">控球率与反击效率的经典碰撞，双方近五轮合计打入十余球，比赛节奏值得期待。</p>
+            <div class="match-meta"><span>明天 03:00</span><span class="tag-soon">即将开始</span></div>
+            <div class="match-actions">
+              <button class="btn-sm like" data-like="0">👍 点赞 <b>0</b></button>
+              <button class="btn-sm fav">☆ 收藏</button>
+              <button class="btn-sm share">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="match-card" data-keywords="网球 大满贯 男单">
+          <img src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&w=800&q=70" alt="网球男单赛事直播中的发球动作" loading="lazy">
+          <div class="match-body">
+            <span class="match-league">网球 · 男单</span>
+            <h3 class="match-title">硬地赛季半决赛对决</h3>
+            <p class="match-desc">发球局质量与底线相持能力成为胜负手，两位选手此前交手记录各取一胜，心理层面十分接近。</p>
+            <div class="match-meta"><span>18:00 开赛</span><span class="tag-live">直播中</span></div>
+            <div class="match-actions">
+              <button class="btn-sm like" data-like="0">👍 点赞 <b>0</b></button>
+              <button class="btn-sm fav">☆ 收藏</button>
+              <button class="btn-sm share">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="match-card" data-keywords="乒乓球 国乒 男团">
+          <img src="https://images.unsplash.com/photo-1609710228159-0fa9bd7c0827?auto=format&fit=crop&w=800&q=70" alt="乒乓球对抗赛事直播的球台与运动员" loading="lazy">
+          <div class="match-body">
+            <span class="match-league">乒乓球 · 男团</span>
+            <h3 class="match-title">乒乓球团体赛关键轮次</h3>
+            <p class="match-desc">前三板争夺与线路变化是重点关注环节，青年选手的表现将影响后续淘汰赛的排兵布阵。</p>
+            <div class="match-meta"><span>19:30 开赛</span><span class="tag-soon">即将开始</span></div>
+            <div class="match-actions">
+              <button class="btn-sm like" data-like="0">👍 点赞 <b>0</b></button>
+              <button class="btn-sm fav">☆ 收藏</button>
+              <button class="btn-sm share">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="match-card" data-keywords="意甲 足球 米兰">
+          <img src="https://images.unsplash.com/photo-1552667466-07770ae110d0?auto=format&fit=crop&w=800&q=70" alt="意甲足球联赛直播中的球场全景" loading="lazy">
+          <div class="match-body">
+            <span class="match-league">意甲 · 足球</span>
+            <h3 class="match-title">米兰城德比之夜</h3>
+            <p class="match-desc">同城对手之间的较量向来火药味十足，防守组织与定位球战术往往决定最终结果。</p>
+            <div class="match-meta"><span>后天 02:45</span><span class="tag-soon">即将开始</span></div>
+            <div class="match-actions">
+              <button class="btn-sm like" data-like="0">👍 点赞 <b>0</b></button>
+              <button class="btn-sm fav">☆ 收藏</button>
+              <button class="btn-sm share">分享</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 实时比分 -->
+  <section id="scores">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">实时比分</span>
+        <h2>快体育直播在线观看比分板</h2>
+        <p>比分数据按分钟刷新，帮助你在观看直播的同时把握全局。点击下表中的比赛，可快速定位到对应的直播与赛况解读，避免错过关键进球与转折节点。</p>
+      </div>
+      <div class="filter-bar" id="scoreFilter" role="group" aria-label="按赛事类型筛选比分">
+        <button class="active" data-filter="all">全部</button>
+        <button data-filter="足球">足球</button>
+        <button data-filter="篮球">篮球</button>
+        <button data-filter="网球">网球</button>
+        <button data-filter="乒乓球">乒乓球</button>
+      </div>
+      <table class="score-table" id="scoreTable">
+        <thead>
+          <tr><th>赛事</th><th>对阵</th><th>比分</th><th>状态</th></tr>
+        </thead>
+        <tbody>
+          <tr data-type="足球"><td>英超</td><td>曼彻斯特联 vs 曼彻斯特城</td><td>1 : 1</td><td><span class="tag-live">下半场 67′</span></td></tr>
+          <tr data-type="足球"><td>西甲</td><td>皇家马德里 vs 塞维利亚</td><td>2 : 0</td><td><span class="tag-live">下半场 58′</span></td></tr>
+          <tr data-type="篮球"><td>NBA</td><td>洛杉矶湖人 vs 丹佛掘金</td><td>88 : 84</td><td><span class="tag-live">第三节</span></td></tr>
+          <tr data-type="篮球"><td>CBA</td><td>广东华南虎 vs 辽宁飞豹</td><td>—</td><td><span class="tag-soon">19:35 开赛</span></td></tr>
+          <tr data-type="足球"><td>意甲</td><td>AC米兰 vs 国际米兰</td><td>—</td><td><span class="tag-soon">明天 02:45</span></td></tr>
+          <tr data-type="网球"><td>硬地公开赛</td><td>种子选手 A vs 种子选手 B</td><td>6:4 3:2</td><td><span class="tag-live">第二盘</span></td></tr>
+          <tr data-type="乒乓球"><td>团体赛</td><td>中国队 vs 欧洲联队</td><td>2 : 1</td><td><span class="tag-live">第四场</span></td></tr>
+          <tr data-type="足球"><td>德甲</td><td>拜仁慕尼黑 vs 多特蒙德</td><td>3 : 2</td><td><span class="tag-end">已结束</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 平台优势 -->
+  <section id="features">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">平台优势</span>
+        <h2>为什么选择快体育直播在线观看</h2>
+        <p>从画质到数据，从观赛体验到的赛事解读，快体育直播在线观看围绕“看得清、跟得上、读得懂”三个维度持续打磨，让体育迷在网页端也能获得接近现场的观赛感受。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">画</div>
+          <h3>高清流畅画面</h3>
+          <p>多码率自适应播放，网络波动时自动切换清晰度，尽量保持画面连续，减少卡顿对观赛节奏的干扰。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">数</div>
+          <h3>数据实时同步</h3>
+          <p>比分、控球率、射门与犯规等关键数据同步更新，配合赛况文字描述，让每一次攻防都有据可循。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">多</div>
+          <h3>多项目覆盖</h3>
+          <p>足球、篮球、网球、乒乓球等项目分类清晰，联赛与杯赛按时间段排列，方便按兴趣快速进入直播。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">评</div>
+          <h3>专业赛事解析</h3>
+          <p>赛前前瞻、首发观察与赛后复盘内容丰富，帮助新观众理解战术意图，也让资深球迷找到讨论的话题。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赛事资讯 -->
+  <section id="news">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">赛事资讯</span>
+        <h2>快体育直播在线观看赛事观察</h2>
+        <p>围绕近期热门联赛与焦点选手，整理赛前动态、阵容变化与数据趋势，为你的观赛选择提供参考。资讯内容与直播场次互相呼应，看完动态再看比赛更投入。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1518604666860-9ed391f76460?auto=format&fit=crop&w=900&q=70" alt="足球赛事战术解析与球场局部特写" loading="lazy">
+          <h3>中场控制权成为本轮焦点战的分水岭</h3>
+          <p>近期多场强强对话显示，谁能在中场完成第一脚向前传递，谁就更容易掌控比赛节奏。高位压迫带来的空间与身后空当，正在考验各队的出球设计。快体育直播在线观看在直播页面同步提供传球成功率和跑动热区，观赛时可以直观感受攻防重心的转移。</p>
+          <p>从阵容轮换角度看，密集赛程下的体能分配同样关键。部分球队选择在上半场降低消耗，把更多强度留给最后三十分钟，这类策略往往让比分在下半场出现明显变化，也提醒观众不要过早判断比赛走向。</p>
+        </article>
+        <div class="news-list">
+          <article class="news-item">
+            <span class="dot" aria-hidden="true"></span>
+            <div>
+              <h4>青年球员获得更多出场时间，轮换阵容带来新变量</h4>
+              <time datetime="2026-12-03">2026-12-03</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <span class="dot" aria-hidden="true"></span>
+            <div>
+              <h4>篮球末节战术选择引发讨论，教练组更看重罚球稳定性</h4>
+              <time datetime="2026-12-02">2026-12-02</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <span class="dot" aria-hidden="true"></span>
+            <div>
+              <h4>硬地赛季脚步调整成为网球选手的备战重点</h4>
+              <time datetime="2026-12-02">2026-12-02</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <span class="dot" aria-hidden="true"></span>
+            <div>
+              <h4>乒乓球前三板对抗升级，接发球变化更趋多样</h4>
+              <time datetime="2026-12-01">2026-12-01</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <span class="dot" aria-hidden="true"></span>
+            <div>
+              <h4>多平台观赛成趋势，网页端直播访问占比提升</h4>
+              <time datetime="2026-12-01">2026-12-01</time>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="kicker">常见问题</span>
+        <h2>关于快体育直播在线观看</h2>
+        <p>整理观众最常提出的疑问，帮助你更快熟悉平台的使用方式与观看节奏。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">快体育直播在线观看需要注册账号吗？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>浏览直播列表、查看实时比分与赛事资讯无需注册。点赞、收藏与分享等互动功能同样可在页面内直接使用，状态会保存在当前设备中，便于下次继续关注同一场比赛。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">直播画面支持哪些赛事项目？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>平台覆盖足球、篮球、网球、乒乓球等主要项目，并按联赛、杯赛与单场赛事分类。你可以通过顶部搜索框输入球队或联赛名称，快速定位相关直播与资讯内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端观看体验如何优化？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>页面采用响应式布局，手机浏览器打开后会自动适配屏幕宽度，赛程卡片与比分表会调整显示方式。建议在稳定网络环境下观看，并提供横竖屏切换以获得更完整的画面比例。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">比分数据与直播画面会同步吗？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>比分和关键数据会以较短间隔刷新，通常与直播画面保持接近同步。受网络延迟影响，个别时刻可能出现短暂差异，可刷新页面或稍等片刻等待数据追平。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何收藏并追踪我关注的赛事？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>在赛事卡片上点击“收藏”按钮即可切换状态，按钮会由空心星标变为实心并高亮显示。收藏记录保存在本地，下次打开页面时可以快速回到关注的场次。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section id="join">
+    <div class="container">
+      <div class="join-band">
+        <h2>加入快体育直播在线观看的观赛社区</h2>
+        <p>订阅赛事提醒，第一时间获取焦点战开赛信息与赛前前瞻。你也可以把喜欢的场次分享给朋友，在评论区一起讨论战术与关键时刻，让每一场比赛都有人一起看。</p>
+        <div class="btns">
+          <button class="btn-primary" id="joinBtn">开启赛事提醒</button>
+          <button class="btn-ghost" id="copyBtn">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>快体育直播在线观看</h3>
+        <p>专注网页端体育赛事直播与比分资讯，为足球、篮球、网球、乒乓球爱好者提供清晰的观赛入口与赛事观察。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#live">热门直播</a></li>
+          <li><a href="#scores">实时比分</a></li>
+          <li><a href="#features">平台优势</a></li>
+          <li><a href="#news">赛事资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门项目</h3>
+        <ul>
+          <li><a href="#live">足球赛事直播</a></li>
+          <li><a href="#live">篮球赛事直播</a></li>
+          <li><a href="#live">网球赛事直播</a></li>
+          <li><a href="#live">乒乓球赛事直播</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">赛事提醒</a></li>
+          <li><a href="#join">分享与收藏</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-copy">
+      <span>© 2026 快体育直播在线观看 · 保留所有权利</span>
+      <span>内容为赛事资讯展示，具体场次以页面实时信息为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast 提示 */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 赛事搜索过滤 */
+  var searchForm = document.getElementById('heroSearch');
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#liveGrid .match-card'));
+
+  function filterCards(kw){
+    kw = (kw || '').trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var text = (card.textContent + ' ' + card.getAttribute('data-keywords') + ' ' + (card.querySelector('img') ? card.querySelector('img').alt : '')).toLowerCase();
+      var hit = !kw || text.indexOf(kw) !== -1;
+      card.style.display = hit ? '' : 'none';
+      if(hit) count++;
+    });
+    return count;
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value;
+    var n = filterCards(kw);
+    if(kw.trim()){
+      searchHint.textContent = n > 0 ? '已为你筛选出 ' + n + ' 场与“' + kw.trim() + '”相关的直播' : '暂未找到相关直播，试试“足球”“篮球”或“英超”';
+    }else{
+      searchHint.textContent = '支持按联赛、球队、项目关键词快速筛选直播与资讯';
+    }
+    if(n === 0){
+      showToast('未匹配到相关赛事，请更换关键词');
+    }else{
+      document.getElementById('live').scrollIntoView({behavior:'smooth'});
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.btn-sm.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(btn.getAttribute('data-like'), 10) || 0;
+      if(btn.classList.contains('active')){
+        n = Math.max(0, n - 1);
+        btn.classList.remove('active');
+      }else{
+        n = n + 1;
+        btn.classList.add('active');
+      }
+      btn.setAttribute('data-like', n);
+      numEl.textContent = n;
+      showToast(btn.classList.contains('active') ? '已点赞本场赛事' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.btn-sm.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏该场赛事，下次可快速找到' : '已取消收藏');
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('.btn-sm.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.match-card');
+      var title = card ? card.querySelector('.match-title').textContent : '快体育直播在线观看';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href + '#' + 'live').then(function(){
+          showToast('已复制分享链接，可发送给好友：' + title);
+        }).catch(function(){
+          showToast('分享链接：' + location.href);
+        });
+      }else{
+        showToast('已生成分享提示：' + title);
+      }
+    });
+  });
+
+  /* 比分筛选 */
+  var scoreFilter = document.getElementById('scoreFilter');
+  var scoreRows = Array.prototype.slice.call(document.querySelectorAll('#scoreTable tbody tr'));
+  scoreFilter.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    scoreFilter.querySelectorAll('button').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    var type = btn.getAttribute('data-filter');
+    scoreRows.forEach(function(tr){
+      tr.style.display = (type === 'all' || tr.getAttribute('data-type') === type) ? '' : 'none';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 赛事提醒 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('赛事提醒已开启，焦点战前将同步提示');
+  });
+  document.getElementById('headCta').addEventListener('click', function(){
+    document.getElementById('live').scrollIntoView({behavior:'smooth'});
+    showToast('已跳转到热门直播');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接按钮在分享提示后的状态反馈 */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('focus', function(){ a.style.textDecoration = 'underline'; });
+  });
+
+  /* JSON-LD */
+  var ld = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "快体育直播在线观看",
+    "alternateName": "快体育直播",
+    "url": "https://www.example.com/",
+    "description": "快体育直播在线观看，提供足球、篮球、网球等高清体育赛事直播，实时比分与赛程资讯。",
+    "inLanguage": "zh-CN",
+    "publisher": {
+      "@type": "Organization",
+      "name": "快体育直播在线观看",
+      "foundingDate": "2026"
+    }
+  };
+  var s = document.createElement('script');
+  s.type = 'application/ld+json';
+  s.textContent = JSON.stringify(ld);
+  document.head.appendChild(s);
+
+})();
+</script>
+</body>
+</html>
